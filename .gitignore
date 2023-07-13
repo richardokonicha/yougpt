@@ -4,3 +4,4 @@ venv/
 weed_images/
 content/
 .env
+.gitignore
